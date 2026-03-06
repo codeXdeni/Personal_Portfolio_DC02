@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Deni Cortez | Portfolio</title>
+        <meta name="description" content="Portfolio of Deni Cortez - projects, skills, and Contact." />
+        <link rel="icon" href="assets/icons/favicon.ico" />
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/responsive.css" />
+        <script defer src="js/main.js"></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to Content</a>
+        
+        <header class="site-header">
+            <nav class="nav" aria-label="Primary">
+                <a class="brand" href="index.html" aria-label="Home">
+                    <span class="brand-mark">DC</span>
+                    <span class="brand-text">Deni Cortez</span>
+                </a>
+
+                <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                </button>
+
+                <div class="nav-links" data-nav-links>
+                    <a class="nav-link is-active" href="index.html">Home</a>
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link" href="projects.html">Projects</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                    <a class="nav-link nav-cta" href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+                </div>
+            </nav>
+        </header>
+
+        <main id="main">
+            <section class="hero">
+                <div class="container hero-grid">
+                    <div class="hero-copy">
+                        <p class="eyebrow">Full-Stack Developer (in progress)</p>
+                        <h1 class="hero-title">
+                            Building clean, fast websites & apps for real people.
+                        </h1>
+                        <p class="hero-subtitle">
+                            I’m Deni — based in Oregon. I’m sharpening my skills through real projects and consistent practice.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a class="btn primary" href="projects.html">View Projects</a>
+                            <a class="btn" href="contact.html">Contact Me</a>
+                        </div>
+
+                        <ul class="hero-stats" aria-label="Highlights">
+                            <li><span class="stat-number">9+</span><span class="stat-label">Portfolio builds</span></li>
+                            <li><span class="stat-number">2</span><span class="stat-label">Core tracks</span></li>
+                            <li><span class="stat-number">∞</span><span class="stat-label">Curiosity</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="hero-card">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2 class="card-title">Quick Intro</h2>
+                                <p class="card-subtitle">What I’m focused on right now</p>
+                            </div>
+                            <ul class="checklist">
+                                <li>HTML/CSS fundamentals + responsive layouts</li>
+                                <li>JavaScript (DOM, fetch, components)</li>
+                                <li>Git/GitHub workflow + portfolio projects</li>
+                            </ul>
+                            <div class="card-footer">
+                                <a class="text-link" href="about.html">More about me →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Featured Projects</h2>
+                        <p>Three quick examples. See the full list on the projects page.</p>
+                    </div>
+
+                    <div class="grid cards-3" id="featured-projects" data-project-grid>
+                    <!-- JS can render cards here; fallback static cards below -->
+                        <article class="project-card card">
+                            <h3 class="project-title">Local Business Landing Page</h3>
+                            <p class="project-desc">A fast, responsive landing page template with clean sections and CTA.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Responsive</span>
+                            </div>
+                            <div class="project-actions">
+                                <a class="btn small" href="projects.html">Details</a>
+                            </div>
+                        </article>
+
+                        <article class="project-card card">
+                            <h3 class="project-title">To-Do App (Vanilla JS)</h3>
+                            <p class="project-desc">CRUD tasks with localStorage persistence and filtering.</p>
+                            <div class="project-tags">
+                                <span class="tag">JavaScript</span><span class="tag">DOM</span><span class="tag">localStorage</span>
+                            </div>
+                            <div class="project-actions">
+                                <a class="btn small" href="projects.html">Details</a>
+                            </div>
+                        </article>
+
+                        <article class="project-card card">
+                            <h3 class="project-title">API Data Viewer</h3>
+                            <p class="project-desc">Fetch + render data with loading and error states.</p>
+                            <div class="project-tags">
+                                <span class="tag">Fetch</span><span class="tag">UI States</span><span class="tag">Accessibility</span>
+                            </div>
+                            <div class="project-actions">
+                                <a class="btn small" href="projects.html">Details</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="section-footer">
+                        <a class="btn" href="projects.html">See All Projects</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-grid">
+                <p>© <span data-year></span> Deni Cortez. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

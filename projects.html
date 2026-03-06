@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Projects | Deni Cortez</title>
+        <meta name="description" content="Projects by Deni Cortez — websites, apps, and experiments." />
+        <link rel="icon" href="assets/icons/favicon.ico" />
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/responsive.css" />
+        <script defer src="js/main.js"></script>
+    </head>
+
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="site-header">
+            <nav class="nav" aria-label="Primary">
+                <a class="brand" href="index.html" aria-label="Home">
+                    <span class="brand-mark">DC</span>
+                    <span class="brand-text">Deni Cortez</span>
+                </a>
+
+                <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                </button>
+
+                <div class="nav-links" data-nav-links>
+                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link is-active" href="projects.html">Projects</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                    <a class="nav-link nav-cta" href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+                </div>
+            </nav>
+        </header>
+
+        <main id="main">
+            <section class="page-hero">
+                <div class="container">
+                    <h1>Projects</h1>
+                    <p class="lead">A growing list of builds. Each one teaches me something new.</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="container">
+                    <div class="projects-toolbar card">
+                        <label class="input-group">
+                            <span class="input-label">Search</span>
+                            <input type="search" placeholder="Type to filter (e.g., JS, landing, API)" data-project-search />
+                        </label>
+
+                        <label class="input-group">
+                            <span class="input-label">Tag</span>
+                            <select data-project-filter>
+                            <option value="all">All</option>
+                            <option value="html">HTML</option>
+                            <option value="css">CSS</option>
+                            <option value="javascript">JavaScript</option>
+                            <option value="api">API</option>
+                            </select>
+                        </label>
+                    </div>
+
+                    <div class="grid cards-3" data-project-grid>
+                    <!-- JS renders these from main.js (fallback static if JS off) -->
+                    </div>
+
+                    <p class="muted" data-project-empty hidden>No projects match your filter.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-grid">
+                <p>© <span data-year></span> Deni Cortez. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

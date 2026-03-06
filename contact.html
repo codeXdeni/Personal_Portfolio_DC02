@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Contact | Deni Cortez</title>
+        <meta name="description" content="Contact Deni Cortez." />
+        <link rel="icon" href="assets/icons/favicon.ico" />
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/responsive.css" />
+        <script defer src="js/main.js"></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="site-header">
+            <nav class="nav" aria-label="Primary">
+                <a class="brand" href="index.html" aria-label="Home">
+                    <span class="brand-mark">DC</span>
+                    <span class="brand-text">Deni Cortez</span>
+                </a>
+
+                <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                </button>
+
+                <div class="nav-links" data-nav-links>
+                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link" href="projects.html">Projects</a>
+                    <a class="nav-link is-active" href="contact.html">Contact</a>
+                    <a class="nav-link nav-cta" href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+                </div>
+            </nav>
+        </header>
+
+        <main id="main">
+            <section class="page-hero">
+                <div class="container">
+                    <h1>Contact</h1>
+                    <p class="lead">Want to collaborate or hire me for a small build? Send a message.</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="container grid contact-grid">
+                    <form class="card" id="contact-form" novalidate>
+                        <h2>Send a message</h2>
+
+                        <label class="input-group">
+                            <span class="input-label">Name</span>
+                            <input name="name" type="text" autocomplete="name" required minlength="2" />
+                            <small class="input-help" data-error-for="name"></small>
+                        </label>
+
+                        <label class="input-group">
+                            <span class="input-label">Email</span>
+                            <input name="email" type="email" autocomplete="email" required />
+                            <small class="input-help" data-error-for="email"></small>
+                        </label>
+
+                        <label class="input-group">
+                            <span class="input-label">Message</span>
+                            <textarea name="message" rows="5" required minlength="10"></textarea>
+                            <small class="input-help" data-error-for="message"></small>
+                        </label>
+
+                        <button class="btn primary" type="submit">Send</button>
+                        <p class="muted" id="form-status" role="status" aria-live="polite"></p>
+                        <p class="muted">This demo form validates in JS. Connect EmailJS / Formspree later to actually send.</p>
+                    </form>
+
+                    <aside class="card">
+                        <h2>Links</h2>
+                        <ul class="link-list">
+                            <li><a href="#" aria-label="GitHub (add your link)">GitHub</a></li>
+                            <li><a href="#" aria-label="LinkedIn (add your link)">LinkedIn</a></li>
+                            <li><a href="assets/resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+                        </ul>
+
+                        <hr class="divider" />
+
+                        <h3>Location</h3>
+                        <p class="muted">Oregon, USA</p>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-grid">
+                <p>© <span data-year></span> Deni Cortez. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
