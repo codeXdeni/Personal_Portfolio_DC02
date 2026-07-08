@@ -5,6 +5,7 @@ A simple multi-page portfolio site (HTML/CSS/JS).
 ## Pages
 - `index.html` — hero + featured projects
 - `about.html` — background + skills
+- `ventures.html` — CALYXR Holdings LLC and its subsidiaries
 - `projects.html` — project grid with search/filter
 - `contact.html` — contact form (demo validation)
 

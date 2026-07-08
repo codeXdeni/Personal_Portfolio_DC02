@@ -17,7 +17,11 @@ There is no build, lint, or test tooling in this repo. To develop:
 
 ### Pages share duplicated markup, not includes
 
-`index.html`, `about.html`, `projects.html`, and `contact.html` each contain a full, independent copy of the `<header class="site-header">` nav and `<footer class="site-footer">`. There is no templating — when editing the nav, footer, brand mark, resume link, or `<head>` boilerplate (favicon, stylesheet links, `<script defer src="js/main.js">`), **update all four HTML files** to keep them in sync. The active page in the nav is marked with `class="nav-link is-active"` on the matching link.
+`index.html`, `about.html`, `ventures.html`, `projects.html`, and `contact.html` each contain a full, independent copy of the `<header class="site-header">` nav and `<footer class="site-footer">`. There is no templating — when editing the nav, footer, brand mark, resume link, or `<head>` boilerplate (favicon, stylesheet links, `<script defer src="js/main.js">`), **update all five HTML files** to keep them in sync. The active page in the nav is marked with `class="nav-link is-active"` on the matching link.
+
+### `ventures.html` — CALYXR Holdings LLC
+
+A dedicated page for Deni's holding company, kept separate from `projects.html` (which is for individual code projects, not businesses). It covers the holding-company model at a high level and lists the two active subsidiaries — Axisforge Software (technology engine) and Dexon Services (client/cash-flow engine) — as placeholder `.project-card` entries pending real sites/links. Uses a new `.cards-2` grid class (defined alongside `.cards-3` in `style.css`/`responsive.css`) for the two-subsidiary layout. Keep public copy here scoped and portfolio-appropriate — it intentionally does not include internal-only planning details (e.g. additional subsidiaries, AI infrastructure, long-term expansion roadmap) that exist outside this repo.
 
 ### CSS: two-file split
 

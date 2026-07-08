@@ -1,6 +1,7 @@
 @media (max-width: 900px){
   .hero-grid{ grid-template-columns: 1fr; }
   .cards-3{ grid-template-columns: 1fr; }
+  .cards-2{ grid-template-columns: 1fr; }
   .about-grid{ grid-template-columns: 1fr; }
   .contact-grid{ grid-template-columns: 1fr; }
   .projects-toolbar{ grid-template-columns: 1fr; }

@@ -245,8 +245,11 @@ a:hover{
     display: grid; 
     gap: 1rem; 
 }
-.cards-3{ 
-    grid-template-columns: repeat(3, 1fr); 
+.cards-3{
+    grid-template-columns: repeat(3, 1fr);
+}
+.cards-2{
+    grid-template-columns: repeat(2, 1fr);
 }
 
 .card{
