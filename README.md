@@ -1,19 +1,20 @@
-# deni-portfolio
+# Deni Cortez — Personal Portfolio
 
-A simple multi-page portfolio site (HTML/CSS/JS).
+A multi-page portfolio site (HTML/CSS/JS) for Deni Cortez — Oregon-based developer
+and founder of [CALYXR Holdings LLC](https://github.com/codeXdeni/calyxr-holdings).
+Styled with CALYXR's ocean-to-forest brand palette (navy/cyan/forest-green).
 
 ## Pages
-- `index.html` — hero + featured projects
-- `about.html` — background + skills
-- `projects.html` — project grid with search/filter
-- `contact.html` — contact form (demo validation)
+- `index.html` — hero + featured projects (CALYXR Holdings, CALYXR Virtual HQ, ARIES AI)
+- `about.html` — background, skills, current builds, and 2026 goals
+- `projects.html` — full project grid with search/filter, including future work
+- `contact.html` — contact form (demo validation) + real GitHub/LinkedIn links
 
 ## Run locally
 Just open `index.html` in your browser, or use VS Code Live Server.
 
-## Customize
-1. Replace `DC` brand mark, name, and text in the header.
-2. Add your links in `contact.html`.
-3. Update projects list in `js/main.js`.
-4. Drop your images into `assets/images/` and reference them in HTML.
-5. Replace `assets/resume.pdf` with your actual resume.
+## Maintaining
+1. Update the projects list in `js/main.js` as new CALYXR/personal projects ship.
+2. Swap `status` (`live` / `progress` / `planned`) as projects move through their lifecycle.
+3. Drop real screenshots into `assets/images/` and wire them into project cards as they become available.
+4. Replace `assets/resume.pdf` with the latest resume.
