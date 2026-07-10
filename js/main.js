@@ -25,44 +25,46 @@
   // Projects data (edit this list)
   const projects = [
     {
-      title: "Local Business Landing Page",
-      desc: "A responsive landing page template with CTA and sections.",
-      tags: ["html", "css", "responsive"],
-      live: "#",
-      repo: "#",
+      title: "CALYXR Holdings LLC",
+      desc: "A four-company Oregon ecosystem — parent brand CALYXR Holdings plus AxisForge Software, Northvale Properties, and Dexon Services — united by one mission: help local businesses thrive and adapt.",
+      tags: ["business", "html", "css"],
+      status: "live",
+      statusLabel: "Live",
+      live: null,
+      repo: null,
     },
     {
-      title: "To-Do App (Vanilla JS)",
-      desc: "CRUD tasks with localStorage persistence + filters.",
-      tags: ["javascript", "dom", "localstorage"],
-      live: "#",
-      repo: "#",
+      title: "CALYXR Virtual HQ",
+      desc: "A pixel-art inspired command center for managing CALYXR's departments, projects, and AI agents. v1.0 shipped a Pixel Office tab — an autonomous agent simulation rendered on canvas.",
+      tags: ["javascript", "dashboard"],
+      status: "live",
+      statusLabel: "v1.0 Shipped",
+      live: null,
+      repo: "https://github.com/codeXdeni/CALYXR-Virtual-HQ",
     },
     {
-      title: "API Data Viewer",
-      desc: "Fetch + render data with loading and error states.",
-      tags: ["javascript", "api", "fetch"],
-      live: "#",
-      repo: "#",
+      title: "ARIES AI Ecosystem",
+      desc: "A local-first AI platform powered by Ollama, Open WebUI, Discord, and self-hosted language models — the automation layer behind CALYXR's AI agents.",
+      tags: ["ai", "javascript"],
+      status: "progress",
+      statusLabel: "In Progress",
+      live: null,
+      repo: null,
     },
     {
-      title: "Portfolio Template Pack",
-      desc: "Reusable layouts for different small business categories.",
-      tags: ["html", "css"],
-      live: "#",
-      repo: "#",
-    },
-    {
-      title: "Form Validation UI",
-      desc: "Accessible validation patterns and friendly error messages.",
-      tags: ["javascript", "accessibility"],
-      live: "#",
-      repo: "#",
+      title: "Budgeting App",
+      desc: "A financial planning tool designed to help working families gain greater control over their finances. Planned MVP launch in 2026.",
+      tags: ["javascript", "planned"],
+      status: "planned",
+      statusLabel: "Planned",
+      live: null,
+      repo: null,
     },
   ];
 
   // Render project cards on projects page (and optionally featured)
   const grid = document.querySelector("[data-project-grid]");
+  const isFeaturedGrid = grid?.id === "featured-projects";
   const emptyMsg = document.querySelector("[data-project-empty]");
   const searchInput = document.querySelector("[data-project-search]");
   const filterSelect = document.querySelector("[data-project-filter]");
@@ -72,16 +74,23 @@
     article.className = "project-card card";
     article.dataset.tags = p.tags.join(" ");
 
+    const statusHtml = p.statusLabel
+      ? `<span class="tag status-${p.status}">${p.statusLabel}</span>`
+      : "";
     const tagsHtml = p.tags.map(t => `<span class="tag">${t}</span>`).join("");
+
+    const actions = [];
+    if (p.live) actions.push(`<a class="btn small" href="${p.live}" target="_blank" rel="noopener">Live</a>`);
+    if (p.repo) actions.push(`<a class="btn small" href="${p.repo}" target="_blank" rel="noopener">Repo</a>`);
+    const actionsHtml = actions.length
+      ? actions.join("")
+      : `<span class="muted">Repo/demo coming soon</span>`;
 
     article.innerHTML = `
       <h3 class="project-title">${p.title}</h3>
       <p class="project-desc">${p.desc}</p>
-      <div class="project-tags">${tagsHtml}</div>
-      <div class="project-actions">
-        <a class="btn small" href="${p.live}" target="_blank" rel="noopener">Live</a>
-        <a class="btn small" href="${p.repo}" target="_blank" rel="noopener">Repo</a>
-      </div>
+      <div class="project-tags">${statusHtml}${tagsHtml}</div>
+      <div class="project-actions">${actionsHtml}</div>
     `;
     return article;
   }
@@ -109,9 +118,13 @@
 
   // Only run rendering if the grid exists on this page
   if (grid) {
-    render(projects);
-    searchInput?.addEventListener("input", applyFilters);
-    filterSelect?.addEventListener("change", applyFilters);
+    if (isFeaturedGrid) {
+      render(projects.slice(0, 3));
+    } else {
+      render(projects);
+      searchInput?.addEventListener("input", applyFilters);
+      filterSelect?.addEventListener("change", applyFilters);
+    }
   }
 
   // Contact form demo validation
